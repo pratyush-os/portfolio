@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pratyush Sharma Portfolio</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* BODY */
+body{
+    background: black;
+    color: white;
+    overflow-x:hidden;
+}
+
+/* ANIMATED BACKGROUND */
+body::before{
+    content:"";
+    position:fixed;
+    width:200%;
+    height:200%;
+    background: radial-gradient(circle, #0ff, transparent, #f0f);
+    animation: moveBg 10s linear infinite;
+    z-index:-1;
+    opacity:0.2;
+}
+
+@keyframes moveBg{
+    0%{transform:translate(0,0);}
+    50%{transform:translate(-25%,-25%);}
+    100%{transform:translate(0,0);}
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 50px;
+}
+
+nav h1{
+    color:#0ff;
+}
+
+nav a{
+    color:white;
+    margin-left:20px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#0ff;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-around;
+    text-align:center;
+}
+
+.hero img{
+    width:300px;
+    border-radius:50%;
+    box-shadow:0 0 40px #0ff;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-20px);}
+}
+
+.hero h2{
+    font-size:40px;
+}
+
+.hero span{
+    color:#0ff;
+}
+
+/* GLOW BUTTON */
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 25px;
+    border:2px solid #0ff;
+    color:#0ff;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0ff;
+    color:black;
+    box-shadow:0 0 20px #0ff;
+}
+
+/* SECTION */
+section{
+    padding:80px 50px;
+    text-align:center;
+}
+
+/* SKILLS */
+.skills span{
+    display:inline-block;
+    margin:10px;
+    padding:10px 20px;
+    border:1px solid #0ff;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+.skills span:hover{
+    background:#0ff;
+    color:black;
+}
+
+/* PROJECT */
+.project{
+    border:1px solid #0ff;
+    padding:20px;
+    margin-top:20px;
+    transition:0.3s;
+}
+
+.project:hover{
+    box-shadow:0 0 20px #0ff;
+}
+
+/* CONTACT */
+.contact a{
+    display:block;
+    margin:10px;
+    color:#0ff;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    border-top:1px solid #0ff;
+}
+
+/* TYPING */
+.typing{
+    border-right:2px solid #0ff;
+    white-space:nowrap;
+    overflow:hidden;
+    width:0;
+    animation: typing 4s steps(30) infinite alternate;
+}
+
+@keyframes typing{
+    from{width:0}
+    to{width:100%}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h1>Pratyush</h1>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#project">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <div>
+        <h2>Hello, I'm <span>Pratyush Sharma</span></h2>
+        <h3 class="typing">C | Java | DSA Learner</h3>
+        <a href="#contact" class="btn">Hire Me</a>
+    </div>
+
+    <!-- THOR IMAGE -->
+    <img src="https://wallpaperaccess.com/full/37935.jpg">
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate programmer currently learning C, Java and Data Structures & Algorithms.
+        I am building my skills to become a top software engineer.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <span>C</span>
+        <span>Java</span>
+        <span>DSA</span>
+    </div>
+</section>
+
+<!-- PROJECT -->
+<section id="project">
+    <h2>Projects</h2>
+    <div class="project">
+        <h3>C Based Project</h3>
+        <p>Created a project using C language demonstrating logic building and problem solving.</p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <a href="mailto:pratiyushsharma950@gmil.com">Email Me</a>
+    <a href="tel:9286140715">Call Me</a>
+    <a href="#">Instagram: pratyush.w</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Pratyush Sharma | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
